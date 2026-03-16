@@ -1,0 +1,142 @@
+C:\Users\Damaris\AppData\Local\Temporary Projects\Proyecto Jimènez\bin\Debug\Proyecto Jimènez.exe.config
+D:\Johery Carpeta\Jimenez Programacion\Proyecto Jimènez\Proyecto Jimènez\bin\Debug\Proyecto Jimènez.exe.config
+D:\Johery Carpeta\Jimenez Programacion\Proyecto Jimènez\Proyecto Jimènez\bin\Debug\Proyecto Jimènez.exe
+D:\Johery Carpeta\Jimenez Programacion\Proyecto Jimènez\Proyecto Jimènez\bin\Debug\Proyecto Jimènez.pdb
+D:\Johery Carpeta\Jimenez Programacion\Proyecto Jimènez\Proyecto Jimènez\bin\Debug\Proyecto Jimènez.xml
+D:\Johery Carpeta\Jimenez Programacion\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form1.resources
+D:\Johery Carpeta\Jimenez Programacion\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Resources.resources
+D:\Johery Carpeta\Jimenez Programacion\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto Jimènez.vbproj.GenerateResource.Cache
+D:\Johery Carpeta\Jimenez Programacion\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto Jimènez.exe
+D:\Johery Carpeta\Jimenez Programacion\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto Jimènez.xml
+D:\Johery Carpeta\Jimenez Programacion\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto Jimènez.pdb
+D:\Johery Carpeta\Jimenez Programacion\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form2.resources
+F:\Jimenez Programacion\Proyecto Jimènez\Proyecto Jimènez\bin\Debug\Proyecto Jimènez.exe.config
+F:\Jimenez Programacion\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto Jimènez.exe
+F:\Jimenez Programacion\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto Jimènez.xml
+F:\Jimenez Programacion\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto Jimènez.pdb
+F:\Jimenez Programacion\Proyecto Jimènez\Proyecto Jimènez\bin\Debug\Proyecto Jimènez.exe
+F:\Jimenez Programacion\Proyecto Jimènez\Proyecto Jimènez\bin\Debug\Proyecto Jimènez.pdb
+F:\Jimenez Programacion\Proyecto Jimènez\Proyecto Jimènez\bin\Debug\Proyecto Jimènez.xml
+F:\Jimenez Programacion\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form1.resources
+F:\Jimenez Programacion\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form2.resources
+F:\Jimenez Programacion\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form3.resources
+F:\Jimenez Programacion\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form4.resources
+F:\Jimenez Programacion\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Resources.resources
+F:\Jimenez Programacion\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto Jimènez.vbproj.GenerateResource.Cache
+F:\Proyecto Jimènez\Proyecto Jimènez\bin\Debug\Proyecto Jimènez.exe.config
+F:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto Jimènez.exe
+F:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto Jimènez.xml
+F:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto Jimènez.pdb
+F:\Proyecto Jimènez\Proyecto Jimènez\bin\Debug\Proyecto Jimènez.exe
+F:\Proyecto Jimènez\Proyecto Jimènez\bin\Debug\Proyecto Jimènez.pdb
+F:\Proyecto Jimènez\Proyecto Jimènez\bin\Debug\Proyecto Jimènez.xml
+F:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form2.resources
+F:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form3.resources
+F:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form4.resources
+F:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Resources.resources
+F:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto Jimènez.vbproj.GenerateResource.Cache
+F:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form5.resources
+F:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form6.resources
+F:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form7.resources
+F:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form10.resources
+F:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form8.resources
+F:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form9.resources
+D:\Proyecto Jimènez\Proyecto Jimènez\bin\Debug\Proyecto Jimènez.exe.config
+D:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto Jimènez.exe
+D:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto Jimènez.xml
+D:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto Jimènez.pdb
+D:\Proyecto Jimènez\Proyecto Jimènez\bin\Debug\Proyecto Jimènez.exe
+D:\Proyecto Jimènez\Proyecto Jimènez\bin\Debug\Proyecto Jimènez.pdb
+D:\Proyecto Jimènez\Proyecto Jimènez\bin\Debug\Proyecto Jimènez.xml
+D:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form1.resources
+D:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form10.resources
+D:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form2.resources
+D:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form3.resources
+D:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form4.resources
+D:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form5.resources
+D:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form6.resources
+D:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form7.resources
+D:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form8.resources
+D:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form9.resources
+D:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Resources.resources
+D:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto Jimènez.vbproj.GenerateResource.Cache
+G:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form10.resources
+G:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form2.resources
+G:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form3.resources
+G:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form4.resources
+G:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form5.resources
+G:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form6.resources
+G:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form7.resources
+G:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form8.resources
+G:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form9.resources
+G:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Resources.resources
+G:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto Jimènez.vbproj.GenerateResource.Cache
+G:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form11.resources
+F:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form11.resources
+F:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto Jimènez.vbprojResolveAssemblyReference.cache
+F:\Proyecto Jimènez\Proyecto Jimènez\bin\Debug\PdfSharp.dll
+F:\Proyecto Jimènez\Proyecto Jimènez\bin\Debug\de\PdfSharp.resources.dll
+G:\Proyecto Jimènez\Proyecto Jimènez\bin\Debug\PdfSharp.dll
+G:\Proyecto Jimènez\Proyecto Jimènez\bin\Debug\de\PdfSharp.resources.dll
+G:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto Jimènez.vbprojResolveAssemblyReference.cache
+G:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form12.resources
+G:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form13.resources
+G:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form14.resources
+G:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form15.resources
+G:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form16.resources
+F:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Inicio.resources
+F:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form12.resources
+F:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form13.resources
+F:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form14.resources
+F:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form15.resources
+F:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form16.resources
+G:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Inicio.resources
+G:\Proyecto Jimènez\Proyecto Jimènez\bin\Debug\Jimènez Inventario Informàtica.exe.config
+G:\Proyecto Jimènez\Proyecto Jimènez\bin\Debug\Jimènez Inventario Informàtica.exe.manifest
+G:\Proyecto Jimènez\Proyecto Jimènez\bin\Debug\Jimènez Inventario Informàtica.application
+G:\Proyecto Jimènez\Proyecto Jimènez\bin\Debug\Jimènez Inventario Informàtica.exe
+G:\Proyecto Jimènez\Proyecto Jimènez\bin\Debug\Jimènez Inventario Informàtica.pdb
+G:\Proyecto Jimènez\Proyecto Jimènez\bin\Debug\Jimènez Inventario Informàtica.xml
+G:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Jimènez Inventario Informàtica.exe.manifest
+G:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Jimènez Inventario Informàtica.application
+G:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Jimènez Inventario Informàtica.exe
+G:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Jimènez Inventario Informàtica.xml
+G:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Jimènez Inventario Informàtica.pdb
+F:\Proyecto Jimènez\Proyecto Jimènez\bin\Debug\Jimènez Inventario Informàtica.exe.config
+F:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Jimènez Inventario Informàtica.exe
+F:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Jimènez Inventario Informàtica.xml
+F:\Proyecto Jimènez\Proyecto Jimènez\obj\Debug\Jimènez Inventario Informàtica.pdb
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\obj\Debug\Proyecto Jimènez.vbprojAssemblyReference.cache
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\obj\Debug\Jimènez Inventario Informàtica.exe
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\obj\Debug\Jimènez Inventario Informàtica.xml
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\obj\Debug\Jimènez Inventario Informàtica.pdb
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Inicio.resources
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form10.resources
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form11.resources
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form12.resources
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form13.resources
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form14.resources
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form15.resources
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form16.resources
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form2.resources
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form3.resources
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form4.resources
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form5.resources
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form6.resources
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form7.resources
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form8.resources
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Form9.resources
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\obj\Debug\Proyecto_Jimènez.Resources.resources
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\obj\Debug\Proyecto Jimènez.vbproj.GenerateResource.cache
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\obj\Debug\Proyecto Jimènez.vbproj.CoreCompileInputs.cache
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\bin\Debug\Jimènez Inventario Informàtica.exe.config
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\bin\Debug\Jimènez Inventario Informàtica.exe.manifest
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\bin\Debug\Jimènez Inventario Informàtica.application
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\bin\Debug\Jimènez Inventario Informàtica.exe
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\bin\Debug\Jimènez Inventario Informàtica.pdb
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\bin\Debug\Jimènez Inventario Informàtica.xml
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\bin\Debug\PdfSharp.dll
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\bin\Debug\de\PdfSharp.resources.dll
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\obj\Debug\Jimènez Inventario Informàtica.exe.manifest
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\obj\Debug\Jimènez Inventario Informàtica.application
+C:\Universidad\Programacion II\Proyecto jimenez\Proyecto Jimènez\obj\Debug\Proyecto Jimènez.vbproj.CopyComplete
